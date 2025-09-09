@@ -1,0 +1,1 @@
+dog, triết gia khuyển nho
